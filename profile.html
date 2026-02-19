@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | HR Policy Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="dashboard.html" class="nav-logo">
+                <div class="nav-logo-icon">HR</div>
+                <span>HR Portal</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="policies.html">Policies</a></li>
+                <li><a href="profile.html" class="active">Profile</a></li>
+                <li><a href="announcements.html">Announcements</a></li>
+                <li><a href="contact.html">Contact HR</a></li>
+                <li><a href="index.html">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="page-header">
+            <h1>Employee Profile</h1>
+            <p>View your personal and employment information</p>
+        </div>
+
+        <div class="profile-container">
+            <div class="profile-card">
+                <div class="profile-header">
+                    <div class="profile-avatar">👤</div>
+                    <h2>Aishwarya</h2>
+                    <p>Senior Software Engineer</p>
+                </div>
+                <div class="profile-body">
+                    <div class="profile-info-item">
+                        <label>Employee ID</label>
+                        <span>EMP-2024-0892</span>
+                    </div>
+                    <div class="profile-info-item">
+                        <label>Department</label>
+                        <span>Engineering</span>
+                    </div>
+                    <div class="profile-info-item">
+                        <label>Location</label>
+                        <span>New York, USA</span>
+                    </div>
+                    <div class="profile-info-item">
+                        <label>Status</label>
+                        <span style="color: var(--success-color);">● Active</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-details">
+                <h3>Personal Information</h3>
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <label>Full Name</label>
+                        <span>Aishwarya</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Email Address</label>
+                        <span>aishwarya@company.com</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Phone Number</label>
+                        <span>+1 (555) 123-4567</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Date of Birth</label>
+                        <span>March 15, 2005</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Address</label>
+                        <span>224 SLV SAPPHIRE, New York, USA</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>City, State</label>
+                        <span>New York, NY 10001</span>
+                    </div>
+                </div>
+
+                <h3 style="margin-top: 2rem;">Employment Details</h3>
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <label>Job Title</label>
+                        <span>Senior Software Engineer</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Department</label>
+                        <span>Engineering</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Manager</label>
+                        <span>Kirran Kumar</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Employment Type</label>
+                        <span>Full-Time</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Join Date</label>
+                        <span>January 15, 2022</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Work Anniversary</label>
+                        <span>4 Years</span>
+                    </div>
+                </div>
+
+                <h3 style="margin-top: 2rem;">Leave Balance</h3>
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <label>Annual Leave</label>
+                        <span style="color: var(--primary-color);">18 days remaining</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Sick Leave</label>
+                        <span style="color: var(--success-color);">10 days remaining</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Personal Leave</label>
+                        <span style="color: var(--warning-color);">3 days remaining</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Carry Forward</label>
+                        <span>2 days available</span>
+                    </div>
+                </div>
+
+                <h3 style="margin-top: 2rem;">Emergency Contact</h3>
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <label>Contact Name</label>
+                        <span>Emily Anderson</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Relationship</label>
+                        <span>Spouse</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Phone Number</label>
+                        <span>+1 (555) 987-6543</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Email</label>
+                        <span>emily.anderson@email.com</span>
+                    </div>
+                </div>
+
+                <div style="margin-top: 2rem; padding: 1.5rem; background: #fef3c7; border-radius: var(--border-radius-sm); border-left: 4px solid var(--warning-color);">
+                    <p style="color: #92400e; font-weight: 500;">📋 Need to update your information?</p>
+                    <p style="color: #92400e; font-size: 0.9rem; margin-top: 0.5rem;">Please contact HR to request changes to your profile information. Some details may require documentation.</p>
+                    <a href="contact.html" class="btn btn-primary" style="margin-top: 1rem; display: inline-block; width: auto;">Contact HR</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 HR Policy Portal. All rights reserved.</p>
+    </footer>
+</body>
+</html>

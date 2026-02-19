@@ -1,0 +1,360 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>HR Policy Website - Comprehensive Page Documentation</title>
+<style>
+body { font-family: Calibri, Arial, sans-serif; margin: 40px; line-height: 1.6; }
+h1 { color: #1a365d; border-bottom: 3px solid #3182ce; padding-bottom: 10px; font-size: 28px; }
+h2 { color: #2c5282; margin-top: 30px; border-left: 4px solid #3182ce; padding-left: 10px; font-size: 22px; }
+h3 { color: #2b6cb0; font-size: 18px; margin-top: 20px; }
+h4 { color: #4a5568; font-size: 16px; margin-top: 15px; }
+table { border-collapse: collapse; width: 100%; margin: 15px 0; }
+th, td { border: 1px solid #cbd5e0; padding: 10px; text-align: left; }
+th { background-color: #3182ce; color: white; }
+tr:nth-child(even) { background-color: #f7fafc; }
+.content-box { background-color: #ebf8ff; padding: 15px; border-radius: 5px; margin: 10px 0; }
+.usefulness { background-color: #c6f6d5; padding: 10px; border-left: 4px solid #38a169; margin: 10px 0; }
+.code-box { background-color: #2d3748; color: #e2e8f0; padding: 15px; border-radius: 5px; margin: 10px 0; font-family: Consolas, monospace; font-size: 13px; white-space: pre-wrap; }
+.features-list { background-color: #faf5ff; padding: 15px; border-left: 4px solid #805ad5; margin: 10px 0; }
+.design-box { background-color: #fffaf0; padding: 15px; border-left: 4px solid #dd6b20; margin: 10px 0; }
+.accessibility-box { background-color: #fff5f5; padding: 15px; border-left: 4px solid #e53e3e; margin: 10px 0; }
+.toc { background-color: #f0fff4; padding: 20px; border-radius: 8px; margin: 20px 0; }
+.toc ul { columns: 2; }
+.toc li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+
+<h1>HR Policy Website - Comprehensive Page Documentation</h1>
+
+<p><strong>Project Name:</strong> HR Policy Portal<br>
+<strong>Document Version:</strong> 2.0<br>
+<strong>Date Created:</strong> February 16, 2026<br>
+<strong>Total Pages:</strong> 7 HTML Pages + 1 CSS Stylesheet<br>
+<strong>Technology Stack:</strong> HTML5, CSS3<br>
+<strong>Responsive:</strong> Yes (Mobile-Friendly)</p>
+
+<hr>
+
+<h2>Table of Contents</h2>
+<div class="toc">
+<ul>
+<li>1. index.html - Login Page</li>
+<li>2. dashboard.html - Main Dashboard</li>
+<li>3. policies.html - HR Policies Listing</li>
+<li>4. policy-details.html - Individual Policy View</li>
+<li>5. profile.html - Employee Profile</li>
+<li>6. announcements.html - HR Announcements</li>
+<li>7. contact.html - Contact HR Page</li>
+<li>8. styles.css - Stylesheet Documentation</li>
+<li>9. Common Elements &amp; Best Practices</li>
+<li>10. Project Summary</li>
+</ul>
+</div>
+
+<hr>
+
+<h2>Project Overview</h2>
+<div class="content-box">
+<p>The HR Policy Portal is a comprehensive web-based human resources management system designed to provide employees with easy access to company policies, personal profile information, HR announcements, and communication channels with the HR department. The website follows modern web development practices using semantic HTML5 elements and CSS3 for styling, ensuring accessibility, maintainability, and a professional user experience.</p>
+</div>
+
+<h3>Key Objectives</h3>
+<ul>
+<li><strong>Centralized Information:</strong> Single platform for all HR-related information and policies</li>
+<li><strong>Self-Service:</strong> Employees can access information without contacting HR directly</li>
+<li><strong>Transparency:</strong> Clear communication of company policies and updates</li>
+<li><strong>Accessibility:</strong> Easy-to-navigate interface for all employees</li>
+<li><strong>Consistency:</strong> Uniform design language across all pages</li>
+</ul>
+
+<hr>
+
+<h2>1. index.html - Login Page</h2>
+
+<h3>Page Overview</h3>
+<div class="content-box">
+<p>This is the entry point and authentication page for the HR Policy Portal. It serves as the security gateway ensuring that only authorized employees can access sensitive HR information. The page features a clean, centered login card with company branding, professional styling, and intuitive form fields for user authentication.</p>
+</div>
+
+<h3>Page Features</h3>
+<div class="features-list">
+<ul>
+<li>Centered login card with company logo ("HR" branding)</li>
+<li>Welcome message with descriptive subtitle</li>
+<li>Email input field with validation</li>
+<li>Password input field with secure masking</li>
+<li>Submit button for form submission</li>
+<li>Password recovery link</li>
+<li>Contact HR support link</li>
+<li>Clean, distraction-free design</li>
+</ul>
+</div>
+
+<h3>Complete Tags and Attributes Used</h3>
+<table>
+<tr><th>Tag</th><th>Attributes</th><th>Purpose</th><th>Detailed Explanation</th></tr>
+<tr><td>&lt;!DOCTYPE html&gt;</td><td>-</td><td>Document type declaration</td><td>Declares the document as HTML5, ensuring browsers render it in standards mode</td></tr>
+<tr><td>&lt;html&gt;</td><td>lang="en"</td><td>Root element</td><td>The lang attribute specifies English language for accessibility and SEO</td></tr>
+<tr><td>&lt;head&gt;</td><td>-</td><td>Document metadata container</td><td>Contains meta information, title, and stylesheet links</td></tr>
+<tr><td>&lt;meta&gt;</td><td>charset="UTF-8"</td><td>Character encoding</td><td>Ensures proper display of special characters and international text</td></tr>
+<tr><td>&lt;meta&gt;</td><td>name="viewport", content="width=device-width, initial-scale=1.0"</td><td>Responsive design</td><td>Makes the page mobile-friendly by controlling viewport scaling</td></tr>
+<tr><td>&lt;title&gt;</td><td>-</td><td>Page title</td><td>Displays "Login | HR Policy Portal" in browser tab</td></tr>
+<tr><td>&lt;link&gt;</td><td>rel="stylesheet", href="styles.css"</td><td>External stylesheet</td><td>Links to external CSS file for consistent styling</td></tr>
+<tr><td>&lt;body&gt;</td><td>-</td><td>Document body</td><td>Contains all visible page content</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="login-container"</td><td>Outer container</td><td>Flex container that centers the login card vertically and horizontally</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="login-card"</td><td>Login card</td><td>White card with shadow containing all login elements</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="login-logo"</td><td>Logo container</td><td>Displays "HR" text as the company logo/branding</td></tr>
+<tr><td>&lt;h1&gt;</td><td>class="login-title"</td><td>Main heading</td><td>Displays "Welcome Back" as the primary greeting</td></tr>
+<tr><td>&lt;p&gt;</td><td>class="login-subtitle"</td><td>Subtitle text</td><td>Secondary text explaining the purpose of the page</td></tr>
+<tr><td>&lt;form&gt;</td><td>action="dashboard.html"</td><td>Login form</td><td>Form container; action attribute redirects to dashboard on submission</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="form-group"</td><td>Form field wrapper</td><td>Groups label and input together for styling</td></tr>
+<tr><td>&lt;label&gt;</td><td>for="email"</td><td>Email label</td><td>Accessible label linked to email input via "for" attribute</td></tr>
+<tr><td>&lt;input&gt;</td><td>type="email", id="email", placeholder="Enter your email", required</td><td>Email input</td><td>Email field with HTML5 validation, placeholder text, and required attribute</td></tr>
+<tr><td>&lt;label&gt;</td><td>for="password"</td><td>Password label</td><td>Accessible label linked to password input</td></tr>
+<tr><td>&lt;input&gt;</td><td>type="password", id="password", placeholder="Enter your password", required</td><td>Password input</td><td>Password field with masked characters for security</td></tr>
+<tr><td>&lt;button&gt;</td><td>type="submit", class="btn btn-primary"</td><td>Submit button</td><td>Primary action button that submits the form</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="login-footer"</td><td>Footer section</td><td>Contains helper links at bottom of card</td></tr>
+<tr><td>&lt;p&gt;</td><td>-</td><td>Paragraph</td><td>Contains text with embedded links</td></tr>
+<tr><td>&lt;a&gt;</td><td>href="#"</td><td>Password reset link</td><td>Placeholder link for password recovery functionality</td></tr>
+<tr><td>&lt;a&gt;</td><td>href="contact.html"</td><td>Contact HR link</td><td>Navigates to the Contact HR page</td></tr>
+</table>
+
+<h3>Code Structure Example</h3>
+<div class="code-box">&lt;form action="dashboard.html"&gt;
+    &lt;div class="form-group"&gt;
+        &lt;label for="email"&gt;Email Address&lt;/label&gt;
+        &lt;input type="email" id="email" placeholder="Enter your email" required&gt;
+    &lt;/div&gt;
+    &lt;div class="form-group"&gt;
+        &lt;label for="password"&gt;Password&lt;/label&gt;
+        &lt;input type="password" id="password" placeholder="Enter your password" required&gt;
+    &lt;/div&gt;
+    &lt;button type="submit" class="btn btn-primary"&gt;Sign In&lt;/button&gt;
+&lt;/form&gt;</div>
+
+<h3>Design Considerations</h3>
+<div class="design-box">
+<ul>
+<li><strong>Centered Layout:</strong> Login card is perfectly centered using CSS Flexbox for a professional, focused appearance</li>
+<li><strong>Visual Hierarchy:</strong> Logo → Title → Subtitle → Form → Footer creates a natural reading flow</li>
+<li><strong>Color Scheme:</strong> Uses primary brand colors with subtle shadows for depth</li>
+<li><strong>Minimalist Design:</strong> No navigation bar to keep users focused on authentication</li>
+<li><strong>White Space:</strong> Adequate padding and margins for readability</li>
+</ul>
+</div>
+
+<h3>Accessibility Features</h3>
+<div class="accessibility-box">
+<ul>
+<li><strong>Label Association:</strong> All input fields have properly linked labels using the "for" attribute</li>
+<li><strong>Required Attribute:</strong> Browser-native validation for mandatory fields</li>
+<li><strong>Input Types:</strong> Semantic input types (email, password) trigger appropriate keyboard on mobile</li>
+<li><strong>Placeholder Text:</strong> Provides hints without replacing labels</li>
+<li><strong>Language Attribute:</strong> html lang="en" helps screen readers</li>
+</ul>
+</div>
+
+<h3>Practical Usefulness</h3>
+<div class="usefulness">
+<p><strong>For Employees:</strong></p>
+<ul>
+<li>Secure entry point to access all HR resources</li>
+<li>Simple, intuitive login process</li>
+<li>Quick access to password recovery if needed</li>
+<li>Direct link to HR contact for login issues</li>
+</ul>
+<p><strong>For Organization:</strong></p>
+<ul>
+<li>Controls access to sensitive HR information</li>
+<li>Professional first impression of the HR system</li>
+<li>Can be integrated with actual authentication systems</li>
+</ul>
+</div>
+
+<hr>
+
+<h2>2. dashboard.html - Main Dashboard</h2>
+
+<h3>Page Description</h3>
+<div class="content-box">
+<p>The central hub of the HR Portal. Displays a welcome banner, quick access cards to all major sections (Policies, Profile, Announcements, Contact), employee quick stats (leave balance, pending requests), recent announcements preview, and HR team member profiles.</p>
+</div>
+
+<h3>Tags and Attributes Used</h3>
+<table>
+<tr><th>Tag</th><th>Attributes</th><th>Purpose</th></tr>
+<tr><td>&lt;nav&gt;</td><td>class="navbar"</td><td>Site-wide navigation bar</td></tr>
+<tr><td>&lt;ul&gt;, &lt;li&gt;</td><td>class="nav-links"</td><td>Navigation menu items list</td></tr>
+<tr><td>&lt;a&gt;</td><td>href, class="active"</td><td>Links with active state highlighting</td></tr>
+<tr><td>&lt;main&gt;</td><td>class="main-container"</td><td>Main content area (semantic HTML)</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="dashboard-grid", class="dashboard-card"</td><td>Grid layout for feature cards</td></tr>
+<tr><td>&lt;h1&gt;, &lt;h3&gt;, &lt;h4&gt;</td><td>-</td><td>Content hierarchy and headings</td></tr>
+<tr><td>&lt;footer&gt;</td><td>class="footer"</td><td>Copyright and footer information</td></tr>
+</table>
+
+<div class="usefulness">
+<strong>Usefulness:</strong> Provides employees with a quick overview of everything important at a glance - leave balances, recent announcements, and easy navigation to all HR services.
+</div>
+
+<hr>
+
+<h2>3. policies.html - HR Policies Listing</h2>
+
+<h3>Page Description</h3>
+<div class="content-box">
+<p>Displays a grid of 8 policy cards covering: Leave Policy, Code of Conduct, Work From Home, Dress Code, Health & Safety, Anti-Harassment, IT & Data Security, and Travel & Expenses. Each card shows the policy title, last updated date, brief description, category tag, and a "Read More" link.</p>
+</div>
+
+<h3>Tags and Attributes Used</h3>
+<table>
+<tr><th>Tag</th><th>Attributes</th><th>Purpose</th></tr>
+<tr><td>&lt;div&gt;</td><td>class="policies-grid"</td><td>CSS Grid container for policy cards</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="policy-card"</td><td>Individual policy card containers</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="policy-card-header", style (inline gradient)</td><td>Colored header with custom gradients</td></tr>
+<tr><td>&lt;h3&gt;</td><td>-</td><td>Policy titles</td></tr>
+<tr><td>&lt;span&gt;</td><td>class="policy-tag"</td><td>Category labels (Essential, Mandatory, Updated, etc.)</td></tr>
+<tr><td>&lt;a&gt;</td><td>href="policy-details.html", class="policy-link"</td><td>Links to detailed policy pages</td></tr>
+<tr><td>&lt;p&gt;</td><td>-</td><td>Policy descriptions</td></tr>
+</table>
+
+<div class="usefulness">
+<strong>Usefulness:</strong> Allows employees to browse all company policies in an organized, visually appealing format. Category tags help identify policy importance at a glance.
+</div>
+
+<hr>
+
+<h2>4. policy-details.html - Individual Policy View</h2>
+
+<h3>Page Description</h3>
+<div class="content-box">
+<p>Displays the complete Leave Policy document with structured sections: Purpose, Scope, Types of Leave (Annual, Sick, Maternity, Paternity, Bereavement, Unpaid), Leave Request Procedure, Public Holidays, and Policy Violations. Includes a sidebar with quick navigation, PDF download option, related policies, and HR contact.</p>
+</div>
+
+<h3>Tags and Attributes Used</h3>
+<table>
+<tr><th>Tag</th><th>Attributes</th><th>Purpose</th></tr>
+<tr><td>&lt;h1&gt;, &lt;h2&gt;, &lt;h3&gt;</td><td>-</td><td>Document structure hierarchy (sections, subsections)</td></tr>
+<tr><td>&lt;ul&gt;, &lt;li&gt;</td><td>-</td><td>Bulleted lists for policy details and rules</td></tr>
+<tr><td>&lt;p&gt;</td><td>-</td><td>Policy content paragraphs</td></tr>
+<tr><td>&lt;aside&gt;</td><td>class="policy-sidebar"</td><td>Semantic sidebar element for navigation</td></tr>
+<tr><td>&lt;a&gt;</td><td>href="#anchor", class="download-btn"</td><td>In-page anchor links and download button</td></tr>
+<tr><td>&lt;span&gt;</td><td>-</td><td>Metadata display (dates, version numbers)</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="policy-meta", class="sidebar-card"</td><td>Metadata and sidebar card containers</td></tr>
+</table>
+
+<div class="usefulness">
+<strong>Usefulness:</strong> Provides complete policy information in a readable format. Quick navigation sidebar helps employees jump to specific sections, and PDF download allows offline access.
+</div>
+
+<hr>
+
+<h2>5. profile.html - Employee Profile</h2>
+
+<h3>Page Description</h3>
+<div class="content-box">
+<p>Displays comprehensive employee information including: profile card with avatar and job title, personal information (name, email, phone, DOB, address), employment details (department, manager, join date, employment type), leave balance summary (annual, sick, personal leave remaining), and emergency contact information.</p>
+</div>
+
+<h3>Tags and Attributes Used</h3>
+<table>
+<tr><th>Tag</th><th>Attributes</th><th>Purpose</th></tr>
+<tr><td>&lt;div&gt;</td><td>class="profile-card", class="profile-header"</td><td>Profile card layout structure</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="profile-avatar"</td><td>Avatar placeholder display</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="profile-info-item", class="detail-item"</td><td>Key-value information rows</td></tr>
+<tr><td>&lt;label&gt;</td><td>-</td><td>Field labels for information</td></tr>
+<tr><td>&lt;span&gt;</td><td>style (with CSS variables for colors)</td><td>Data values with status color coding</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="details-grid"</td><td>Two-column grid layout for details</td></tr>
+<tr><td>&lt;h2&gt;, &lt;h3&gt;</td><td>-</td><td>Section headings</td></tr>
+</table>
+
+<div class="usefulness">
+<strong>Usefulness:</strong> Employees can view their personal and employment information, verify data accuracy, check leave balances, and ensure emergency contact details are up to date.
+</div>
+
+<hr>
+
+<h2>6. announcements.html - HR Announcements</h2>
+
+<h3>Page Description</h3>
+<div class="content-box">
+<p>Displays a chronological list of 10 company announcements including: WFH Policy Update, Performance Review Cycle, Health Insurance Enhancement, Compliance Training Reminder, Office Renovation, Wellness Program Launch, Leave Policy Update, Town Hall Meeting, Code of Conduct Update, and IT Security Awareness. Each announcement includes date, title, description, and category tag.</p>
+</div>
+
+<h3>Tags and Attributes Used</h3>
+<table>
+<tr><th>Tag</th><th>Attributes</th><th>Purpose</th></tr>
+<tr><td>&lt;div&gt;</td><td>class="announcements-container"</td><td>Container for all announcements</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="announcement-item"</td><td>Individual announcement cards</td></tr>
+<tr><td>&lt;span&gt;</td><td>class="announcement-date"</td><td>Date display formatting</td></tr>
+<tr><td>&lt;span&gt;</td><td>class="announcement-tag tag-update/important/new/notice"</td><td>Colored category badges</td></tr>
+<tr><td>&lt;h3&gt;</td><td>-</td><td>Announcement titles</td></tr>
+<tr><td>&lt;p&gt;</td><td>-</td><td>Announcement content/description</td></tr>
+</table>
+
+<div class="usefulness">
+<strong>Usefulness:</strong> Keeps employees informed about policy updates, mandatory trainings, company events, benefits changes, and important HR notices. Category tags help prioritize reading.
+</div>
+
+<hr>
+
+<h2>7. contact.html - Contact HR Page</h2>
+
+<h3>Page Description</h3>
+<div class="content-box">
+<p>Provides multiple ways to contact HR including: a detailed contact form (name, email, subject dropdown, message textarea, urgency level), HR department information card (email, phone, office location, service desk extension, office hours), emergency contact details, and a FAQ section with common questions.</p>
+</div>
+
+<h3>Tags and Attributes Used</h3>
+<table>
+<tr><th>Tag</th><th>Attributes</th><th>Purpose</th></tr>
+<tr><td>&lt;form&gt;</td><td>action</td><td>Message submission form</td></tr>
+<tr><td>&lt;input&gt;</td><td>type="text", type="email", id, placeholder, required</td><td>Form input fields with validation</td></tr>
+<tr><td>&lt;select&gt;</td><td>id, required</td><td>Dropdown menus for subject and urgency</td></tr>
+<tr><td>&lt;option&gt;</td><td>value</td><td>Dropdown menu options</td></tr>
+<tr><td>&lt;textarea&gt;</td><td>id, placeholder, required</td><td>Multi-line message input field</td></tr>
+<tr><td>&lt;div&gt;</td><td>class="contact-info-item"</td><td>Contact information cards</td></tr>
+<tr><td>&lt;h4&gt;</td><td>-</td><td>Section labels and headings</td></tr>
+<tr><td>&lt;br&gt;</td><td>-</td><td>Line breaks within address text</td></tr>
+</table>
+
+<div class="usefulness">
+<strong>Usefulness:</strong> Provides multiple communication channels for employees to reach HR. Urgency levels help prioritize requests, and FAQ section answers common questions without needing to contact HR.
+</div>
+
+<hr>
+
+<h2>Common Elements Across All Pages</h2>
+
+<h3>Shared Components</h3>
+<table>
+<tr><th>Element</th><th>Tags Used</th><th>Purpose</th></tr>
+<tr><td>Navigation Bar</td><td>&lt;nav&gt;, &lt;ul&gt;, &lt;li&gt;, &lt;a class="active"&gt;</td><td>Consistent site-wide navigation with active page highlighting</td></tr>
+<tr><td>Responsive Meta</td><td>&lt;meta name="viewport"&gt;</td><td>Mobile-friendly responsive design</td></tr>
+<tr><td>Character Encoding</td><td>&lt;meta charset="UTF-8"&gt;</td><td>Proper character display support</td></tr>
+<tr><td>External Stylesheet</td><td>&lt;link rel="stylesheet" href="styles.css"&gt;</td><td>Consistent styling across all pages</td></tr>
+<tr><td>Footer</td><td>&lt;footer&gt; with &lt;p&gt;</td><td>Copyright and branding information</td></tr>
+<tr><td>Semantic HTML</td><td>&lt;main&gt;, &lt;nav&gt;, &lt;footer&gt;, &lt;aside&gt;</td><td>Accessibility and SEO optimization</td></tr>
+</table>
+
+<h3>File Structure</h3>
+<table>
+<tr><th>File</th><th>Type</th><th>Description</th></tr>
+<tr><td>index.html</td><td>HTML</td><td>Login/Authentication page</td></tr>
+<tr><td>dashboard.html</td><td>HTML</td><td>Main dashboard/home page</td></tr>
+<tr><td>policies.html</td><td>HTML</td><td>Policy listing page</td></tr>
+<tr><td>policy-details.html</td><td>HTML</td><td>Individual policy detail page</td></tr>
+<tr><td>profile.html</td><td>HTML</td><td>Employee profile page</td></tr>
+<tr><td>announcements.html</td><td>HTML</td><td>HR announcements page</td></tr>
+<tr><td>contact.html</td><td>HTML</td><td>Contact HR page</td></tr>
+<tr><td>styles.css</td><td>CSS</td><td>Stylesheet for all pages</td></tr>
+</table>
+
+<hr>
+<p style="text-align: center; color: #718096; margin-top: 30px;">
+<em>Document generated for HR Policy Website Project</em><br>
+© 2026 HR Policy Portal
+</p>
+
+</body>
+</html>

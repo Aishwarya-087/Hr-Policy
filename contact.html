@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact HR | HR Policy Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="dashboard.html" class="nav-logo">
+                <div class="nav-logo-icon">HR</div>
+                <span>HR Portal</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="policies.html">Policies</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="announcements.html">Announcements</a></li>
+                <li><a href="contact.html" class="active">Contact HR</a></li>
+                <li><a href="index.html">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="page-header">
+            <h1>Contact HR</h1>
+            <p>Have questions? We're here to help!</p>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-form-card">
+                <h2>Send Us a Message</h2>
+                <p>Fill out the form below and our HR team will get back to you within 24-48 hours.</p>
+
+                <form action="dashboard.html">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="leave">Leave & Time Off</option>
+                            <option value="benefits">Benefits & Insurance</option>
+                            <option value="payroll">Payroll & Compensation</option>
+                            <option value="policy">Policy Questions</option>
+                            <option value="complaint">Workplace Concern</option>
+                            <option value="profile">Profile Update</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="Please describe your question or concern in detail..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="urgency">Urgency Level</label>
+                        <select id="urgency">
+                            <option value="normal">Normal - Response within 48 hours</option>
+                            <option value="high">High - Response within 24 hours</option>
+                            <option value="urgent">Urgent - Same day response needed</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Submit Message</button>
+                </form>
+            </div>
+
+            <div class="contact-info-card">
+                <h3>HR Department</h3>
+
+                <div class="contact-info-item">
+                    <div class="contact-info-icon">📧</div>
+                    <div class="contact-info-text">
+                        <h4>Email</h4>
+                        <p>hr@company.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="contact-info-icon">📞</div>
+                    <div class="contact-info-text">
+                        <h4>Phone</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="contact-info-icon">📍</div>
+                    <div class="contact-info-text">
+                        <h4>Office Location</h4>
+                        <p>Building A, Floor 2<br>Room 205-210</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="contact-info-icon">🎫</div>
+                    <div class="contact-info-text">
+                        <h4>HR Service Desk</h4>
+                        <p>Extension: 2500</p>
+                    </div>
+                </div>
+
+                <div class="contact-hours">
+                    <h4>Office Hours</h4>
+                    <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                    <p>Saturday: 10:00 AM - 2:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+
+                <div style="margin-top: 2rem; padding: 1.25rem; background: rgba(255,255,255,0.15); border-radius: var(--border-radius-sm);">
+                    <h4 style="margin-bottom: 0.5rem;">🚨 Emergency Contact</h4>
+                    <p style="font-size: 0.9rem;">For urgent matters outside office hours, please call our emergency HR line:</p>
+                    <p style="font-size: 1.1rem; font-weight: 600; margin-top: 0.5rem;">+1 (555) 999-HELP</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+            <div class="sidebar-card">
+                <h4>🔍 Frequently Asked Questions</h4>
+                <ul style="margin-top: 1rem;">
+                    <li style="margin-bottom: 1rem;">
+                        <a href="policies.html" style="color: var(--text-primary); font-weight: 500;">How do I request leave?</a>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.25rem;">View Leave Policy for detailed instructions</p>
+                    </li>
+                    <li style="margin-bottom: 1rem;">
+                        <a href="profile.html" style="color: var(--text-primary); font-weight: 500;">How can I update my profile?</a>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.25rem;">Contact HR with required documentation</p>
+                    </li>
+                    <li>
+                        <a href="policies.html" style="color: var(--text-primary); font-weight: 500;">What are the WFH guidelines?</a>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.25rem;">Check the Work From Home Policy</p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h4>👥 HR Team Members</h4>
+                <div style="margin-top: 1rem;">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
+                        <div style="width: 50px; height: 50px; background: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">SM</div>
+                        <div>
+                            <p style="font-weight: 600; color: var(--text-primary);">Sarah Miller</p>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary);">HR Director</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
+                        <div style="width: 50px; height: 50px; background: var(--success-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">JD</div>
+                        <div>
+                            <p style="font-weight: 600; color: var(--text-primary);">John Davis</p>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary);">HR Manager</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <div style="width: 50px; height: 50px; background: var(--warning-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">LW</div>
+                        <div>
+                            <p style="font-weight: 600; color: var(--text-primary);">Lisa Wong</p>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary);">HR Coordinator</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-card">
+                <h4>📋 Quick Links</h4>
+                <ul style="margin-top: 1rem;">
+                    <li style="margin-bottom: 0.75rem;">
+                        <a href="policies.html" style="color: var(--primary-color); font-weight: 500;">→ View All Policies</a>
+                    </li>
+                    <li style="margin-bottom: 0.75rem;">
+                        <a href="announcements.html" style="color: var(--primary-color); font-weight: 500;">→ Latest Announcements</a>
+                    </li>
+                    <li style="margin-bottom: 0.75rem;">
+                        <a href="profile.html" style="color: var(--primary-color); font-weight: 500;">→ My Profile</a>
+                    </li>
+                    <li style="margin-bottom: 0.75rem;">
+                        <a href="policy-details.html" style="color: var(--primary-color); font-weight: 500;">→ Leave Policy</a>
+                    </li>
+                    <li>
+                        <a href="dashboard.html" style="color: var(--primary-color); font-weight: 500;">→ Back to Dashboard</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 HR Policy Portal. All rights reserved.</p>
+    </footer>
+</body>
+</html>

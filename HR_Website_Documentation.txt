@@ -1,0 +1,281 @@
+================================================================================
+                    HR POLICY WEBSITE - PAGE DOCUMENTATION
+================================================================================
+
+Project: HR Policy Portal
+Date: February 16, 2026
+Total Pages: 7 HTML Pages + 1 CSS Stylesheet
+Technology: HTML5, CSS3
+
+================================================================================
+                              TABLE OF CONTENTS
+================================================================================
+
+1. index.html - Login Page
+2. dashboard.html - Main Dashboard
+3. policies.html - HR Policies Listing
+4. policy-details.html - Individual Policy View
+5. profile.html - Employee Profile
+6. announcements.html - HR Announcements
+7. contact.html - Contact HR Page
+
+
+================================================================================
+                    1. INDEX.HTML - LOGIN PAGE
+================================================================================
+
+DESCRIPTION:
+Entry point and authentication page for the HR Policy Portal. Features a clean,
+centered login card with company branding, email and password fields, and links
+for password recovery and HR contact.
+
+PAGE FEATURES:
+- Centered login card with company logo ("HR" branding)
+- Welcome message: "Welcome Back"
+- Email and password input fields with validation
+- Sign In submit button
+- Password recovery and Contact HR links
+
+MAIN TAGS USED:
+--------------------------------------------------------------------------------
+Tag          | Attributes                              | Purpose
+--------------------------------------------------------------------------------
+<form>       | action="dashboard.html"                 | Contains login fields, redirects to dashboard on submit
+<input>      | type="email/password", required         | User input fields with HTML5 validation
+<label>      | for="email/password"                    | Accessible labels linked to inputs
+<button>     | type="submit"                           | Submits the login form
+<a>          | href="contact.html"                     | Navigation links to other pages
+--------------------------------------------------------------------------------
+
+USEFULNESS:
+- Secure entry point for employees to access HR resources
+- Controls access to sensitive HR information
+- Simple, intuitive login process with built-in validation
+
+
+================================================================================
+                    2. DASHBOARD.HTML - MAIN DASHBOARD
+================================================================================
+
+DESCRIPTION:
+Central hub of the HR Portal after login. Displays welcome banner, quick access
+cards to all sections, employee stats, recent announcements, and HR team profiles.
+
+PAGE FEATURES:
+- Navigation bar with all section links
+- Welcome banner with greeting
+- 4 Quick access cards (Policies, Profile, Announcements, Contact)
+- Quick Stats (Leave Balance, Pending Requests, Next Holiday)
+- Recent Announcements preview
+- HR Team display
+
+MAIN TAGS USED:
+--------------------------------------------------------------------------------
+Tag          | Attributes                              | Purpose
+--------------------------------------------------------------------------------
+<nav>        | class="navbar"                          | Site-wide navigation bar container
+<ul>/<li>    | class="nav-links"                       | Navigation menu list items
+<main>       | class="main-container"                  | Main content area (semantic HTML)
+<a>          | href, class="dashboard-card"            | Clickable navigation cards
+<footer>     | class="footer"                          | Page footer with copyright
+--------------------------------------------------------------------------------
+
+USEFULNESS:
+- Single page overview of all HR features
+- Quick access to frequently used functions
+- At-a-glance view of leave balances and announcements
+
+
+================================================================================
+                    3. POLICIES.HTML - HR POLICIES LISTING
+================================================================================
+
+DESCRIPTION:
+Central repository displaying all company HR policies in an organized grid
+with visual indicators showing policy importance and update dates.
+
+PAGE FEATURES:
+- Grid layout of 8 policy cards
+- Color-coded card headers
+- Category tags (Essential, Mandatory, Updated, etc.)
+- "Read More" links to detailed pages
+
+POLICIES: Leave, Code of Conduct, WFH, Dress Code, Health & Safety,
+          Anti-Harassment, IT Security, Travel & Expenses
+
+MAIN TAGS USED:
+--------------------------------------------------------------------------------
+Tag          | Attributes                              | Purpose
+--------------------------------------------------------------------------------
+<div>        | class="policies-grid"                   | CSS Grid container for policy cards
+<div>        | class="policy-card"                     | Individual policy card container
+<h3>         | -                                       | Policy title headings
+<span>       | class="policy-tag"                      | Category badge labels
+<a>          | href="policy-details.html"              | Links to detailed policy pages
+--------------------------------------------------------------------------------
+
+USEFULNESS:
+- Quick overview of all company policies in one place
+- Easy identification of recently updated policies
+- Category tags help find relevant policy types
+
+
+================================================================================
+                4. POLICY-DETAILS.HTML - INDIVIDUAL POLICY VIEW
+================================================================================
+
+DESCRIPTION:
+Displays the complete Leave Policy document with structured sections, sidebar
+navigation, PDF download option, and related policy links.
+
+PAGE FEATURES:
+- Full policy document with 7 sections
+- Policy metadata (Effective date, Version)
+- Sidebar with quick navigation and PDF download
+- Related policies and Contact HR links
+
+POLICY SECTIONS: Purpose, Scope, Types of Leave, Request Procedure,
+                 Public Holidays, Policy Violations, Contact Info
+
+MAIN TAGS USED:
+--------------------------------------------------------------------------------
+Tag          | Attributes                              | Purpose
+--------------------------------------------------------------------------------
+<h1>/<h2>/<h3>| -                                      | Document structure (title, sections, subsections)
+<ul>/<li>    | -                                       | Bulleted lists for policy rules and details
+<aside>      | class="policy-sidebar"                  | Sidebar navigation (semantic HTML)
+<a>          | href="#anchor"                          | In-page anchor navigation links
+<p>          | -                                       | Policy content paragraphs
+--------------------------------------------------------------------------------
+
+USEFULNESS:
+- Complete, readable policy information
+- Quick navigation to specific sections
+- PDF download for offline reference
+
+
+================================================================================
+                    5. PROFILE.HTML - EMPLOYEE PROFILE
+================================================================================
+
+DESCRIPTION:
+Displays comprehensive employee information including personal details,
+employment info, leave balances, and emergency contacts.
+
+PAGE FEATURES:
+- Profile card with avatar and job title
+- Personal Information (Name, Email, Phone, DOB, Address)
+- Employment Details (Department, Manager, Join Date)
+- Leave Balance Summary
+- Emergency Contact Information
+
+MAIN TAGS USED:
+--------------------------------------------------------------------------------
+Tag          | Attributes                              | Purpose
+--------------------------------------------------------------------------------
+<div>        | class="profile-card"                    | Profile summary card container
+<h2>/<h3>    | -                                       | Section headings
+<label>      | -                                       | Field name labels
+<span>       | style="color:..."                       | Field values with color coding
+<div>        | class="details-grid"                    | Two-column layout for details
+--------------------------------------------------------------------------------
+
+USEFULNESS:
+- View personal and employment information
+- Check leave balances anytime
+- Verify emergency contact details are current
+
+
+================================================================================
+                6. ANNOUNCEMENTS.HTML - HR ANNOUNCEMENTS
+================================================================================
+
+DESCRIPTION:
+Displays a chronological list of 10 company announcements with dates,
+descriptions, and color-coded category tags.
+
+PAGE FEATURES:
+- 10 announcement items (newest first)
+- Date display for each
+- Detailed descriptions
+- Category tags (Policy Update, Important, Mandatory, Notice, etc.)
+
+MAIN TAGS USED:
+--------------------------------------------------------------------------------
+Tag          | Attributes                              | Purpose
+--------------------------------------------------------------------------------
+<div>        | class="announcements-container"         | Container for all announcements
+<div>        | class="announcement-item"               | Individual announcement card
+<h3>         | -                                       | Announcement title
+<span>       | class="announcement-tag tag-important"  | Color-coded category badges
+<p>          | -                                       | Announcement description text
+--------------------------------------------------------------------------------
+
+USEFULNESS:
+- Stay informed of policy updates and company events
+- Category tags help prioritize what to read
+- Single location for all HR communications
+
+
+================================================================================
+                    7. CONTACT.HTML - CONTACT HR PAGE
+================================================================================
+
+DESCRIPTION:
+Provides multiple ways to contact HR including a contact form, direct contact
+information, office hours, emergency contact, and FAQ section.
+
+PAGE FEATURES:
+- Contact form (Name, Email, Subject, Message, Urgency)
+- HR Department info (Email, Phone, Office, Hours)
+- Emergency contact number
+- FAQ section
+
+MAIN TAGS USED:
+--------------------------------------------------------------------------------
+Tag          | Attributes                              | Purpose
+--------------------------------------------------------------------------------
+<form>       | action="dashboard.html"                 | Contact form container
+<input>      | type="text/email", required             | Text and email input fields
+<select>     | id="subject/urgency"                    | Dropdown menus for subject and urgency
+<textarea>   | placeholder, required                   | Multi-line message input
+<button>     | type="submit"                           | Form submission button
+--------------------------------------------------------------------------------
+
+USEFULNESS:
+- Multiple ways to contact HR (form, email, phone)
+- Urgency levels help prioritize requests
+- FAQ answers common questions without contacting HR
+
+
+================================================================================
+                    COMMON ELEMENTS ACROSS ALL PAGES
+================================================================================
+
+SHARED TAGS ON EVERY PAGE:
+--------------------------------------------------------------------------------
+Tag              | Purpose
+--------------------------------------------------------------------------------
+<nav>            | Navigation bar (except login page)
+<main>           | Main content area
+<footer>         | Copyright footer
+<a>              | Navigation links
+<div>            | Layout containers with CSS classes
+--------------------------------------------------------------------------------
+
+
+================================================================================
+                         DOCUMENT SUMMARY
+================================================================================
+
+This HR Policy Website uses these KEY HTML TAGS:
+
+STRUCTURE:    <nav>, <main>, <aside>, <footer>
+CONTENT:      <h1>-<h4>, <p>, <ul>/<li>, <span>
+FORMS:        <form>, <input>, <select>, <textarea>, <button>, <label>
+NAVIGATION:   <a> with href attributes
+LAYOUT:       <div> with CSS class attributes
+
+================================================================================
+                    Document generated: February 16, 2026
+================================================================================

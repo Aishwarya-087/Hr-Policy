@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | HR Policy Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="dashboard.html" class="nav-logo">
+                <div class="nav-logo-icon">HR</div>
+                <span>HR Portal</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="policies.html">Policies</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="announcements.html">Announcements</a></li>
+                <li><a href="contact.html">Contact HR</a></li>
+                <li><a href="index.html">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="dashboard-welcome">
+            <h1>Welcome back, Employee!</h1>
+            <p>Access company policies, update your profile, and stay informed with the latest HR announcements.</p>
+        </div>
+
+        <div class="dashboard-grid">
+            <a href="policies.html" class="dashboard-card">
+                <div class="dashboard-card-icon">📋</div>
+                <h3>HR Policies</h3>
+                <p>View and download company policies including leave policy, code of conduct, and more.</p>
+            </a>
+
+            <a href="profile.html" class="dashboard-card">
+                <div class="dashboard-card-icon">👤</div>
+                <h3>My Profile</h3>
+                <p>View and manage your employee profile, department details, and personal information.</p>
+            </a>
+
+            <a href="announcements.html" class="dashboard-card">
+                <div class="dashboard-card-icon">📢</div>
+                <h3>Announcements</h3>
+                <p>Stay updated with the latest HR notices, policy changes, and company updates.</p>
+            </a>
+
+            <a href="contact.html" class="dashboard-card">
+                <div class="dashboard-card-icon">✉️</div>
+                <h3>Contact HR</h3>
+                <p>Have questions? Reach out to the HR team for support and assistance.</p>
+            </a>
+        </div>
+
+        <div style="margin-top: 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+            <div class="sidebar-card">
+                <h4>Quick Stats</h4>
+                <div class="profile-info-item">
+                    <label>Leave Balance</label>
+                    <span>18 days</span>
+                </div>
+                <div class="profile-info-item">
+                    <label>Pending Requests</label>
+                    <span>2</span>
+                </div>
+                <div class="profile-info-item">
+                    <label>Next Holiday</label>
+                    <span>Mar 15, 2026</span>
+                </div>
+            </div>
+
+            <div class="sidebar-card">
+                <h4>Recent Announcements</h4>
+                <ul>
+                    <li style="margin-bottom: 1rem;">
+                        <a href="announcements.html" style="color: var(--text-primary); font-weight: 500;">New WFH Policy Update</a>
+                        <p style="font-size: 0.8rem; color: var(--text-secondary);">Feb 12, 2026</p>
+                    </li>
+                    <li style="margin-bottom: 1rem;">
+                        <a href="announcements.html" style="color: var(--text-primary); font-weight: 500;">Annual Performance Review</a>
+                        <p style="font-size: 0.8rem; color: var(--text-secondary);">Feb 10, 2026</p>
+                    </li>
+                    <li>
+                        <a href="announcements.html" style="color: var(--text-primary); font-weight: 500;">Health Insurance Update</a>
+                        <p style="font-size: 0.8rem; color: var(--text-secondary);">Feb 8, 2026</p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h4>HR Team</h4>
+                <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                    <div style="width: 45px; height: 45px; background: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">SM</div>
+                    <div>
+                        <p style="font-weight: 600; color: var(--text-primary);">Kirran</p>
+                        <p style="font-size: 0.8rem; color: var(--text-secondary);">HR Manager</p>
+                    </div>
+                </div>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div style="width: 45px; height: 45px; background: var(--success-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">JD</div>
+                    <div>
+                        <p style="font-weight: 600; color: var(--text-primary);">Aishwarya</p>
+                        <p style="font-size: 0.8rem; color: var(--text-secondary);">HR Coordinator</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 HR Policy Portal. All rights reserved.</p>
+    </footer>
+</body>
+</html>
